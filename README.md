@@ -1,27 +1,42 @@
-# Guilherme Reis
+# Guilherme Reis · GovTech e transformação digital municipal
 
-**Software developer building digital services for local government**
+Desenvolvo sistemas para tornar a gestão pública mais simples, rastreável e próxima do cidadão. Meu portfólio cobre atendimento, transparência, gestão veterinária, avaliação institucional e apoio a compras públicas.
 
-I build software that helps residents track service requests, municipal teams coordinate responses, and the public see what government funding is intended to support.
+> **Do processo manual ao serviço digital:** soluções demonstráveis, adaptáveis à realidade municipal e projetadas com rastreabilidade, controle de acesso e proteção de dados.
 
-## Featured projects
+## Soluções em destaque
 
-### Municipal Ombudsman Platform
+| Solução | Problema que resolve | Valor para a gestão |
+| --- | --- | --- |
+| [Ouvidoria Municipal](https://github.com/Guireispmj/ouvidoria-municipal) | Solicitações dispersas e baixa visibilidade do atendimento | Centraliza manifestações, encaminhamentos, respostas, prazos e indicadores |
+| [Portal de Emendas](https://github.com/Guireispmj/portal-emendas) | Dificuldade para acompanhar recursos e execução | Organiza consulta pública, filtros, painéis, importação e trilha de auditoria |
+| [Animal Luz](https://github.com/Guireispmj/AnimalLuz) | Prontuários, agenda e estoque veterinário fragmentados | Reúne atendimento clínico, adoção, medicamentos e relatórios em um só fluxo |
+| [Avaliação Institucional](https://github.com/Guireispmj/sistemas-01) | Critérios de desempenho pouco consistentes | Padroniza avaliações e transforma notas em uma leitura objetiva |
+| [Apoio à Licitação](https://github.com/Guireispmj/sistemas-02) | Comparação manual de propostas e justificativas | Estrutura critérios, habilitação, comparação e recomendação documentada |
 
-Give residents a single place to submit and track service requests. Municipal staff can review submissions, route them to the right department, and approve responses when required. Dashboards show case volumes and status across teams.
+## O que uma prefeitura pode contratar
 
-[See a resident request from submission to response](https://github.com/Guireispmj/Guireispmj/blob/main/projetos/ouvidoria-municipal.md)
+- Diagnóstico e digitalização de processos administrativos
+- Portal público responsivo e área interna com perfis de acesso
+- Painéis gerenciais, indicadores, relatórios e exportações
+- Integração, migração e saneamento de dados
+- Implantação em infraestrutura própria ou ambiente contratado
+- Treinamento, documentação e evolução assistida
 
-### Public Funding Transparency Portal
+## Como conduzo um projeto
 
-Make funding allocated through legislative budget amendments easier to find and understand. Visitors can filter records, view financial totals, and export their results. Municipal staff can maintain records and supporting documents in the administration area.
+1. **Descoberta:** processo atual, usuários, regras e pontos de risco.
+2. **Demonstração:** protótipo navegável para validar a experiência.
+3. **Adequação:** identidade, campos, permissões, relatórios e integrações.
+4. **Implantação:** configuração, testes, treinamento e entrada em operação.
+5. **Evolução:** acompanhamento, correções e novas entregas priorizadas.
 
-[See how a visitor finds and exports funding records](https://github.com/Guireispmj/Guireispmj/blob/main/projetos/portal-emendas.md)
+## Compromisso com confiança
 
-### Animal Luz · Municipal Veterinary Management
+Os repositórios públicos são versões de portfólio. Dados pessoais, credenciais, bancos operacionais e documentos reais não são publicados. Funcionalidades, integrações, infraestrutura, LGPD, suporte e escopo final são definidos para cada implantação.
 
-Give municipal veterinary teams one place to manage animal records, appointments, treatments, inventory, and adoptions. Staff can review an animal's care history and use reports to monitor program activity.
+## Vamos conversar
 
-## Discuss a municipal software project
+Se sua prefeitura, câmara, autarquia ou organização precisa substituir planilhas e tarefas manuais por um fluxo digital rastreável, [abra uma conversa](https://github.com/Guireispmj/Guireispmj/issues/new?title=Conversa%20sobre%20solu%C3%A7%C3%A3o%20para%20gest%C3%A3o%20p%C3%BAblica&body=Órgão%3A%0AProcesso%20que%20deseja%20melhorar%3A%0APrazo%20ou%20prioridade%3A).
 
-If your team is improving a public service or replacing a manual workflow, share a brief, non-sensitive outline in a public GitHub issue. [Start a conversation](https://github.com/Guireispmj/Guireispmj/issues/new?title=Municipal%20software%20project%20inquiry)
+*Demonstrações e repositórios de portfólio não representam, por si só, software homologado ou uma oferta comercial definitiva.*
