@@ -18,11 +18,15 @@ Portais web e painéis internos se comunicam com microsserviços por meio de um 
 
 `JavaScript` · `Python` · `FastAPI` · `PostgreSQL` · `Docker` · `Nginx`
 
+[Ver a demonstração da Ouvidoria com um caso fictício](https://github.com/Guireispmj/Guireispmj/blob/main/projetos/ouvidoria-municipal.md)
+
 ### Portal de Emendas Parlamentares
 
 O portal de transparência permite consultar emendas por ano, origem, autor, objeto e situação. A consulta reúne indicadores financeiros, detalhes dos registros e exportação dos resultados filtrados em PDF, XLSX e CSV. A área administrativa permite manter os registros, gerenciar anexos e acompanhar alterações.
 
 `TypeScript` · `React` · `Vite` · `Node.js` · `Express` · `PostgreSQL`
+
+[Ver a demonstração do Portal de Emendas com dados fictícios](https://github.com/Guireispmj/Guireispmj/blob/main/projetos/portal-emendas.md)
 
 ## Princípios de trabalho
 
