@@ -1,39 +1,27 @@
 # Guilherme Reis
 
-Desenvolvedor de soluções digitais para gestão pública, transparência e atendimento ao cidadão.
+**Software developer building digital services for local government**
 
-## Projetos em destaque
+I build software that helps residents track service requests, municipal teams coordinate responses, and the public see what government funding is intended to support.
 
-### Animal Luz — gestão veterinária municipal
+## Featured projects
 
-Plataforma para cadastro e acompanhamento de animais, prontuários, procedimentos veterinários, agenda, estoque, adoção e relatórios.
+### Municipal Ombudsman Platform
 
-`Python` · `Flask` · `SQLAlchemy` · `SQLite` · `Docker`
+Give residents a single place to submit and track service requests. Municipal staff can review submissions, route them to the right department, and approve responses when required. Dashboards show case volumes and status across teams.
 
-### Ouvidoria Municipal
+[See a resident request from submission to response](https://github.com/Guireispmj/Guireispmj/blob/main/projetos/ouvidoria-municipal.md)
 
-O cidadão registra uma manifestação, envia anexos e acompanha a resposta pelo número de protocolo. A equipe de ouvidoria faz a triagem, encaminha a manifestação à secretaria responsável e, quando aplicável, aprova a resposta. Painéis e relatórios apoiam o acompanhamento dos atendimentos.
+### Public Funding Transparency Portal
 
-Portais web e painéis internos se comunicam com microsserviços por meio de um gateway. A aplicação inclui a transição de SQLite para PostgreSQL.
+Make funding allocated through legislative budget amendments easier to find and understand. Visitors can filter records, view financial totals, and export their results. Municipal staff can maintain records and supporting documents in the administration area.
 
-`JavaScript` · `Python` · `FastAPI` · `PostgreSQL` · `Docker` · `Nginx`
+[See how a visitor finds and exports funding records](https://github.com/Guireispmj/Guireispmj/blob/main/projetos/portal-emendas.md)
 
-[Ver a demonstração da Ouvidoria com um caso fictício](https://github.com/Guireispmj/Guireispmj/blob/main/projetos/ouvidoria-municipal.md)
+### Animal Luz · Municipal Veterinary Management
 
-### Portal de Emendas Parlamentares
+Give municipal veterinary teams one place to manage animal records, appointments, treatments, inventory, and adoptions. Staff can review an animal's care history and use reports to monitor program activity.
 
-O portal de transparência permite consultar emendas por ano, origem, autor, objeto e situação. A consulta reúne indicadores financeiros, detalhes dos registros e exportação dos resultados filtrados em PDF, XLSX e CSV. A área administrativa permite manter os registros, gerenciar anexos e acompanhar alterações.
+## Discuss a municipal software project
 
-`TypeScript` · `React` · `Vite` · `Node.js` · `Express` · `PostgreSQL`
-
-[Ver a demonstração do Portal de Emendas com dados fictícios](https://github.com/Guireispmj/Guireispmj/blob/main/projetos/portal-emendas.md)
-
-## Princípios de trabalho
-
-- Segurança e privacidade desde o início
-- Proteção de dados pessoais e credenciais
-- Interfaces acessíveis para serviços públicos
-- Documentação, versionamento e implantação reproduzível
-- Arquiteturas preparadas para evolução e manutenção
-
-> O acesso ao código-fonte dos projetos institucionais é restrito.
+If your team is improving a public service or replacing a manual workflow, share a brief, non-sensitive outline in a public GitHub issue. [Start a conversation](https://github.com/Guireispmj/Guireispmj/issues/new?title=Municipal%20software%20project%20inquiry)

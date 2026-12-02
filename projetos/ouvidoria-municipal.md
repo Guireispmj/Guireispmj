@@ -1,22 +1,26 @@
-# Ouvidoria Municipal
+# Municipal Ombudsman Platform
 
-A Ouvidoria centraliza o atendimento ao cidadão. O portal oferece um ponto de entrada para registrar manifestações e consultar respostas. Os painéis internos ajudam as equipes a distribuir os atendimentos e acompanhar cada etapa.
+**Track a resident's request from intake to response.**
 
-## Como funciona o atendimento
+Residents can submit requests with supporting attachments and check their progress using a reference number. Ombudsman staff can review incoming cases, assign them to the responsible department, and review the department's response before it goes back to the resident when approval is required.
 
-Este exemplo usa uma solicitação e um protocolo fictícios.
+## Walkthrough · A broken streetlight
 
-| Etapa | O que acontece |
+This example uses a fictional request and reference number.
+
+| Step | What happens |
 | --- | --- |
-| Registro | O cidadão informa que a iluminação de uma praça precisa de manutenção e recebe o protocolo `DEMO-001`. |
-| Triagem | A ouvidoria classifica a solicitação e encaminha o atendimento à equipe responsável pela iluminação pública. |
-| Resposta | A equipe registra o retorno. Quando aplicável, a ouvidoria revisa a resposta antes da liberação. |
-| Acompanhamento | O cidadão consulta a situação do atendimento e a resposta pelo protocolo. |
+| Submit | A resident reports a broken streetlight near a public square and receives reference number `DEMO-001`. |
+| Route | An ombudsman staff member categorizes the request and assigns it to the public lighting department. |
+| Respond | The department records its response. The ombudsman team reviews it if approval is required. |
+| Track | The resident uses the same reference number to check the case status and read the published response. |
 
-## Recursos do sistema
+## What teams can do
 
-- Portal do cidadão com registro, envio de anexos e acompanhamento por protocolo.
-- Painéis para triagem, encaminhamento e resposta entre equipes.
-- Relatórios e indicadores para acompanhar o volume e a situação dos atendimentos.
+- **Ombudsman staff** can route incoming cases and review responses before release.
+- **Department staff** can see assigned cases and record responses in the same workflow.
+- **Managers** can track case volume and status in dashboards and reports.
 
-[Voltar ao portfólio](https://github.com/Guireispmj)
+**Technology** · JavaScript, Python, FastAPI, PostgreSQL, Docker, and Nginx.
+
+[Back to the portfolio](https://github.com/Guireispmj)
