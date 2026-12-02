@@ -1,15 +1,35 @@
-# Portfólio de tecnologia para o setor público
+# Guilherme Reis
 
-Dois projetos municipais voltados a quem precisa registrar uma solicitação, acompanhar uma resposta ou consultar informações sobre recursos públicos.
+Desenvolvedor de soluções digitais para gestão pública, transparência e atendimento ao cidadão.
 
-## Ouvidoria Municipal
+## Projetos em destaque
 
-O cidadão registra uma manifestação, envia anexos e acompanha a resposta pelo número de protocolo. Do lado da prefeitura, a equipe de ouvidoria faz a triagem, encaminha a manifestação à secretaria responsável e acompanha a resposta até a aprovação, quando aplicável.
+### Animal Luz — gestão veterinária municipal
 
-O portal do cidadão e os painéis internos usam JavaScript e se comunicam com serviços Python/FastAPI por meio de um gateway. A aplicação usa Docker e Nginx e inclui a transição de SQLite para PostgreSQL.
+Plataforma para cadastro e acompanhamento de animais, prontuários, procedimentos veterinários, agenda, estoque, adoção e relatórios.
 
-## Portal de Emendas Parlamentares
+`Python` · `Flask` · `SQLAlchemy` · `SQLite` · `Docker`
 
-O portal de transparência permite consultar emendas por ano, origem, autor, objeto e situação. A consulta reúne indicadores financeiros, detalhamento de registros e exportação dos resultados filtrados em PDF, XLSX e CSV. A área administrativa permite manter os registros e seus anexos.
+### Ouvidoria Municipal
 
-A interface usa React, TypeScript e Vite. A API usa Node.js com Express e armazena os registros em PostgreSQL. A consulta exibe uma tabela no desktop e cartões no celular.
+O cidadão registra uma manifestação, envia anexos e acompanha a resposta pelo número de protocolo. A equipe de ouvidoria faz a triagem, encaminha a manifestação à secretaria responsável e, quando aplicável, aprova a resposta. Painéis e relatórios apoiam o acompanhamento dos atendimentos.
+
+Portais web e painéis internos se comunicam com microsserviços por meio de um gateway. A aplicação inclui a transição de SQLite para PostgreSQL.
+
+`JavaScript` · `Python` · `FastAPI` · `PostgreSQL` · `Docker` · `Nginx`
+
+### Portal de Emendas Parlamentares
+
+O portal de transparência permite consultar emendas por ano, origem, autor, objeto e situação. A consulta reúne indicadores financeiros, detalhes dos registros e exportação dos resultados filtrados em PDF, XLSX e CSV. A área administrativa permite manter os registros, gerenciar anexos e acompanhar alterações.
+
+`TypeScript` · `React` · `Vite` · `Node.js` · `Express` · `PostgreSQL`
+
+## Princípios de trabalho
+
+- Segurança e privacidade desde o início
+- Proteção de dados pessoais e credenciais
+- Interfaces acessíveis para serviços públicos
+- Documentação, versionamento e implantação reproduzível
+- Arquiteturas preparadas para evolução e manutenção
+
+> O acesso ao código-fonte dos projetos institucionais é restrito.
