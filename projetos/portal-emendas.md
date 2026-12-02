@@ -1,27 +1,27 @@
-# Public Funding Transparency Portal
+# Portal de Emendas
 
-**Give the public a searchable view of legislative budget amendments.**
+**Transforme registros financeiros complexos em uma consulta pública clara e pesquisável.**
 
-Residents, journalists, and oversight teams can see what each allocation supports, how much was allocated, and the status recorded in the portal. Municipal staff maintain the records and supporting documents through an administration area.
+Cidadãos, imprensa e órgãos de controle podem pesquisar destinação, valor e situação das emendas. A equipe municipal mantém registros, documentos e histórico pela área administrativa.
 
-## Walkthrough · Finding health funding
+## Jornada demonstrada
 
-A visitor searches for health clinic projects and finds two allocations totaling **BRL 195,000**. All records and amounts below are fictional.
+| Etapa | O que acontece |
+| --- | --- |
+| Pesquisa | O visitante filtra por ano, autor, área, descrição ou situação |
+| Visão geral | Indicadores resumem valores e distribuição dos recursos |
+| Detalhamento | Cada emenda reúne execução e documentos relacionados |
+| Exportação | Resultados filtrados podem ser usados em conferência e análise |
+| Administração | Usuários autorizados mantêm dados e consultam alterações |
 
-| Reference | Funded project | Allocation |
-| --- | --- | ---: |
-| DEMO-101 | Health clinic equipment | BRL 120,000 |
-| DEMO-102 | Health clinic treatment room renovation | BRL 75,000 |
-| | **Total** | **BRL 195,000** |
+## Valor para o município
 
-The visitor opens a record for details, then exports the filtered results to share or analyze.
+- Mais facilidade para prestar contas ao cidadão
+- Menos trabalho manual na organização e consulta
+- Indicadores para comunicação e acompanhamento
+- Importação, exportação e trilha de auditoria
+- Separação entre portal público e gestão interna
 
-## What teams can do
+**Tecnologia:** TypeScript, React, Vite, Node.js, Express e PostgreSQL.
 
-- **Visitors** can filter by year, funding source, sponsor, project description, or status and export results in PDF, XLSX, or CSV.
-- **Administrators** can maintain records, manage attachments, and review changes.
-- **Oversight teams** can use financial summaries and record details to review where funding is allocated.
-
-**Technology** · TypeScript, React, Vite, Node.js, Express, and PostgreSQL.
-
-[Back to the portfolio](https://github.com/Guireispmj)
+[Voltar ao portfólio](https://github.com/Guireispmj)

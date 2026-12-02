@@ -8,11 +8,11 @@ Desenvolvo sistemas para tornar a gestão pública mais simples, rastreável e p
 
 | Solução | Problema que resolve | Valor para a gestão |
 | --- | --- | --- |
-| [Ouvidoria Municipal](https://github.com/Guireispmj/ouvidoria-municipal) | Solicitações dispersas e baixa visibilidade do atendimento | Centraliza manifestações, encaminhamentos, respostas, prazos e indicadores |
-| [Portal de Emendas](https://github.com/Guireispmj/portal-emendas) | Dificuldade para acompanhar recursos e execução | Organiza consulta pública, filtros, painéis, importação e trilha de auditoria |
+| [Ouvidoria Municipal](projetos/ouvidoria-municipal.md) | Solicitações dispersas e baixa visibilidade do atendimento | Centraliza manifestações, encaminhamentos, respostas, prazos e indicadores |
+| [Portal de Emendas](projetos/portal-emendas.md) | Dificuldade para acompanhar recursos e execução | Organiza consulta pública, filtros, painéis, importação e trilha de auditoria |
 | [Animal Luz](https://github.com/Guireispmj/AnimalLuz) | Prontuários, agenda e estoque veterinário fragmentados | Reúne atendimento clínico, adoção, medicamentos e relatórios em um só fluxo |
-| [Avaliação Institucional](https://github.com/Guireispmj/sistemas-01) | Critérios de desempenho pouco consistentes | Padroniza avaliações e transforma notas em uma leitura objetiva |
-| [Apoio à Licitação](https://github.com/Guireispmj/sistemas-02) | Comparação manual de propostas e justificativas | Estrutura critérios, habilitação, comparação e recomendação documentada |
+| [Avaliação Institucional](projetos/avaliacao-institucional.md) | Critérios de desempenho pouco consistentes | Padroniza avaliações e transforma notas em uma leitura objetiva |
+| [Apoio à Licitação](projetos/apoio-licitacao.md) | Comparação manual de propostas e justificativas | Estrutura critérios, habilitação, comparação e recomendação documentada |
 
 ## O que uma prefeitura pode contratar
 
